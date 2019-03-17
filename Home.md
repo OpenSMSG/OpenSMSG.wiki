@@ -17,7 +17,8 @@ Most of the work right now is focused on decompiling files to understand how the
 
 ### Contributing
 
-- [Feature Requests]()
+- [Feature Requests](https://github.com/OpenSMSG/OpenSMSG/issues)
+- [Open Issues](https://github.com/OpenSMSG/OpenSMSG/issues)
 
 ### SMSG Technical Information
 
