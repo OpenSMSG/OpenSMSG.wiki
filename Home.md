@@ -1,1 +1,34 @@
-Welcome to the OpenSMSG wiki!
+## Decompiling/ Reverse Engineering
+
+Most of the work right now is focused on decompiling files to understand how they work and reverse engineering the game to understand how the gameplay works.
+
+## Pages
+### General
+- [[Major changes to SMSG]]
+- [[FAQ]]
+- [[Required SMSG Files]] in order to run the game.
+- [[Known Issues from the SMSG Readme]]
+- [[Discovered Bugs]]
+- [[Language Support]]
+
+### Debugging
+- [[Running the Original Game]]
+- [[SMSG Program Structure]]
+
+### Contributing
+
+- [Feature Requests]()
+
+### SMSG Technical Information
+
+- [[Advanced Navigation]]
+- [[Course Building Strategies]]
+- [[Resort Operation Notes]]
+
+### SMSG Game Tips & Notes
+
+- [[Original Patch Notes]]
+
+## External Resources 
+
+- [Backswing](http://jztemple.tripod.com/backswing/index.htm) fan website by JZTemple
