@@ -1,6 +1,6 @@
 ## Decompiling/ Reverse Engineering
 
-Most of the work right now is focused on decompiling files to understand how they work and reverse engineering the game to understand how the gameplay works.
+Most of the work right now is focused on decompiling and reverse engineering files to understand how they work and reverse engineering the game to understand how the gameplay works.
 
 ## Pages
 ### General
