@@ -1,1 +1,1 @@
-This is the file format dedicated to dave games. More research needs to be done into how the data is stored in this file.
+This is the file format dedicated to SMSG save games. More research needs to be done into how the data is stored in this file.
