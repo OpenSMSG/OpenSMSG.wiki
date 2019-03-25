@@ -43,3 +43,4 @@ Most of the work right now is focused on decompiling and reverse engineering fil
 ## External Resources 
 
 - [Backswing](http://jztemple.tripod.com/backswing/index.htm) fan website by JZTemple
+- [r/SimGolf](https://reddit.com/r/SimGolf) Reddit page for SimGolf
