@@ -26,6 +26,16 @@ Most of the work right now is focused on decompiling and reverse engineering fil
 - [[Course Building Strategies]]
 - [[Resort Operation Notes]]
 
+#### SMSG File Formats
+- [[SVE File Format]]
+    - [[TOP10.SVE File Format]]
+- [[PRO File Format]]
+- [[PCX File Format]]
+- [[PAL File Format]]
+- [[CHR File Format]]
+- [[GLF File Format]]
+- [[DTA File Format]]
+
 ### SMSG Game Tips & Notes
 
 - [[Original Patch Notes]]
