@@ -1,7 +1,7 @@
 A lot of the following information was adapted from the [DOS Game Modding Wiki](http://www.shikadi.net/moddingwiki) article on the [PCX Graphics Format](http://www.shikadi.net/moddingwiki/PCX_Format). The content on this page is a combination of info from that site and research I have done using the SMSG game files.
 
 ## About
-> The PCX Format is an image format which is usually used to store full screen (320x200) 16-color EGA, and later 256-color VGA (mode 13h), graphics. It was, for a time, also a general picture format like ```.bmp``` or ```.png```, and was the primary format used by PC Paintbrush. It declined in popularity after support for 24-bit true color images was added too late, by which time many people had switched to competing formats like ```.png``` and ```.JPEG``` (the latter offering far better compression for photos.) It also lacks support for transparency, which resulted in it losing some ground to the GIF format which otherwise provided a similar feature set.
+The PCX Format is an image format which is usually used to store 16-color EGA, and later 256-color VGA , graphics. It was, at one time, a general picture format similar to ```.bmp```, ```.jpeg``` or ```.png```, and was the primary format used by PC Paintbrush. It declined in popularity after a late addition of 24-bit true color and the fact that it lacked support for transparency.
 
 ## File Structure
 There are two main parts to a PCX file, the 128 byte **header** and the **image data** (which is usually compressed).
@@ -26,3 +26,7 @@ There are two main parts to a PCX file, the 128 byte **header** and the **image 
 | 0x?    | 4 | **Horizontal Scroll Size** | Unused (Only supported by PC Paintbrush IV or higher; deals with scrolling)
 | 0x?    | 4 | **Vertical Scroll Size**   | Unused (Only supported by PC Paintbrush IV or higher; deals with scrolling)
 | 0x?    | ? | **?**                | Filler at the end of the header to bring to to 128 bytes in size
+
+## Image Data
+
+Image data starts after the header (starting at offset 0x80 in a PCX file), and depending on what is indicated in the header it may be RLE compressed. The way the data is stored depends on how many color planes are specified. Each row has its color planes stored sequentially, similar to raw EGA data.
