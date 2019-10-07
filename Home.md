@@ -4,7 +4,8 @@ Most of the work right now is focused on decompiling and reverse engineering fil
 
 ## Pages
 ### General
-- [[Major changes to SMSG]]
+- [[Major Changes to SMSG]]
+- [[TODO and Planned Features]]
 - [[FAQ]]
 - [[Required SMSG Files]] in order to run the game.
 - [[Known Issues from the SMSG Readme]]
@@ -16,17 +17,15 @@ Most of the work right now is focused on decompiling and reverse engineering fil
 - [[SMSG Program Structure]]
 
 ### Contributing
-
 - [Feature Requests](https://github.com/OpenSMSG/OpenSMSG/issues)
 - [Open Issues](https://github.com/OpenSMSG/OpenSMSG/issues)
 
 ### SMSG Technical Information
-
 - [[Advanced Navigation]]
 - [[Course Building Strategies]]
 - [[Resort Operation Notes]]
 
-#### SMSG File Formats
+### SMSG File Formats
 - [[SVE File Format]]
     - [[TOP10.SVE File Format]]
 - [[PRO File Format]]
@@ -37,10 +36,8 @@ Most of the work right now is focused on decompiling and reverse engineering fil
 - [[DTA File Format]]
 
 ### SMSG Game Tips & Notes
-
 - [[Original Patch Notes]]
 
 ## External Resources 
-
 - [Backswing](http://jztemple.tripod.com/backswing/index.htm) fan website by JZTemple
 - [r/SimGolf](https://reddit.com/r/SimGolf) Reddit page for SimGolf
