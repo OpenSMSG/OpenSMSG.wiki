@@ -1,0 +1,1 @@
+Below is a running list of the planned features, needs, wants, and various other things I would like to implement into the game without changing the core gameplay too much. The idea is to implement changes that make the game easier and more enjoyable to play and not necessarily easier to the point that it becomes silly and redundant. 
