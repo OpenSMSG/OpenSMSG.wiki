@@ -3,7 +3,7 @@ The following are directions for running the game on various operating systems. 
 
 ## Windows 7/8/10
 ### First Steps
-Upon install select your Sim Golf executable, right click it and open the properties window. From there go to the compatibility screen and set compatibility to 'Windows XP Service Pack 2'. After that the game should run fine in full screen mode.
+Upon install select your Sim Golf executable, right click it and open the properties window. From there go to the compatibility screen and set compatibility to  `Windows XP Service Pack 2`. After that the game should run fine in full screen mode.
 
 See [this Reddit post](https://www.reddit.com/r/SimGolf/comments/euamh4/ive_figured_out_a_way_to_play_sim_golf_on_win_10/) for more trouble shooting help on Windows.
 ### Fullscreen
