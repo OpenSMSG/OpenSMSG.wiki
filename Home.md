@@ -37,6 +37,7 @@ Most of the work right now is focused on decompiling and reverse engineering fil
 
 ### SMSG Game Tips & Notes
 - [[Original Patch Notes]]
+- [[Original SMSG Manual]]
 
 ## External Resources 
 - [Backswing](http://jztemple.tripod.com/backswing/index.htm) fan website by JZTemple
