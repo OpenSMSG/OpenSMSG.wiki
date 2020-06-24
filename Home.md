@@ -26,14 +26,17 @@ Most of the work right now is focused on decompiling and reverse engineering fil
 - [[Resort Operation Notes]]
 
 ### SMSG File Formats
+- [[CHR File Format]]
+- [[CSE File Format]]
+- [[DTA File Format]]
+- [[GLF File Format]]
+- [[PAL File Format]]
+- [[PCX File Format]]
+- [[PRO File Format]]
+- [[SRF File Format]]
 - [[SVE File Format]]
     - [[TOP10.SVE File Format]]
-- [[PRO File Format]]
-- [[PCX File Format]]
-- [[PAL File Format]]
-- [[CHR File Format]]
-- [[GLF File Format]]
-- [[DTA File Format]]
+- [[TXT Story File Format]]
 
 ### SMSG Game Tips & Notes
 - [[Original Patch Notes]]
