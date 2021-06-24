@@ -23,6 +23,7 @@ Most of the work right now is focused on decompiling and reverse engineering fil
 ### SMSG Technical Information
 - [[Advanced Navigation]]
 - [[Course Building Strategies]]
+- [[Golfers]]
 - [[Resort Operation Notes]]
 
 ### SMSG File Formats
