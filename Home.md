@@ -40,8 +40,11 @@ Most of the work right now is focused on decompiling and reverse engineering fil
 - [[TXT Story File Format]]
 
 ### SMSG Game Tips & Notes
+- [[Original FAQs]]
 - [[Original Patch Notes]]
 - [[Original SMSG Manual]]
+- [[Original Tips From the Test Department]]
+- [[Original Course Design Tips]]
 
 ## External Resources 
 - [Backswing](http://jztemple.tripod.com/backswing/index.htm) fan website by JZTemple
