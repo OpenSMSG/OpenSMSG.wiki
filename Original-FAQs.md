@@ -1,3 +1,7 @@
+**NOTE:** This content was pulled from the original [Sid Meier's Sim Golf website](http://web.archive.org/web/20070716104406/http://simgolf.ea.com/help/faq.php).
+
+***
+
 **Q: How do I raise the Imagination rating of my holes?** 
 
 A: The Imagination rating for holes is based on the different type of shots that golfers take when playing your holes. Holes that require your golfers to use any of the Fade, Draw, High-Backspin, and Low-Punch shots will inevitably have higher imagination ratings than those that only require straight shots or those that rely solely on accuracy.
