@@ -6,7 +6,6 @@ Most of the work right now is focused on decompiling and reverse engineering fil
 ### General
 - [[Major Changes to SMSG]]
 - [[TODO and Planned Features]]
-- [[FAQs]]
 - [[Required SMSG Files]] in order to run the game.
 - [[Known Issues from the SMSG Readme]]
 - [[Discovered Bugs]]
