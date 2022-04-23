@@ -1,4 +1,4 @@
-This is the file format dedicated to saving SMSG Pro Golfers for championship play.
+This is the file format dedicated to saving SMSG Pro Golfers for championship play and for loading into your courses.
 
 ## Title
 - Location: `0x0000..0x000F`
@@ -98,14 +98,14 @@ Similar to above it appears the values are selected based off of the binary valu
 
 **NOTE:** Females only have the standard and custom face values (`0x00..0x13`). If you modify the golfer to have a face value grater than `0x13` the save may not load. 
 
-### Clothing `0x0024` 
+### Body Type (Clothing) `0x0024` 
 **Males:**
 | `Value` | Sleeve Length | Pants | Socks |
 | ------- | ------------- | ----- | ----- |
 | `0x00`  | Long          | Long  | Short |
-| `0x10`  | Long          | Long  | Long  |
+| `0x10`  | Short         | Long  | Long  |
 | `0x20`  | Long          | Long  | Long  | 
-| `0x30`  | Short         | Skirt | Short |
+| `0x30`  | Short (Polo)  | Short | Short |
 
 **Females:**
 | `Value` | Sleeve Length | Pants | Socks |
@@ -115,12 +115,29 @@ Similar to above it appears the values are selected based off of the binary valu
 | `0x20`  | Short         | Long  | Short | 
 | `0x30`  | None          | Skirt | Short |
 
-### `0x0025` 
+### Clothing Color `0x0025..0x0028` 
 
+| `Value` | Shirt Color `0x0025` | Pants Color `0x0026` | Glove Color `0x0027` | Skin Color `0x0028` |
+| ------- | ----------- | ----------- | ----------- | ----------- |
+| `0x00`  | White       | Black       | Pink        | Pink        |
+| `0x01`  | Yellow      | Blue        | Beige       | Beige       |
+| `0x02`  | Orange      | Teal        | Brown       | Brown       |
+| `0x03`  | Red         | Green       | Black       | Black       |
+| `0x04`  | Dark Red    | Light Green | White       |             |
+| `0x05`  | Green       | Orange      |             |             |
+| `0x06`  | Teal        | Red         |             |             |
+| `0x07`  | Blue        | Tan         |             |             |
+| `0x08`  | Purple      | Yellow      |             |             |
+| `0x09`  | Black       | White       |             |             |
 
-
+### Body Type `0x002C`
+| `Value` | Body Type   |
+| ------- | ----------- |
+| `0x87`  | Color Flag? |
+| `0x8E`  | Child       |
+ 
 ## Description/Bio
-- Location `0x0020..0x022F`
+- Location `0x0030..0x022F`
 - Data type: `String`
 
 **About:** This segment holds the description and bio of each golfer. The length is currently unknown but the max seen so far is about 100 bytes<sup>‡</sup>. 
