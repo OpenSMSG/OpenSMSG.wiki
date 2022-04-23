@@ -12,11 +12,112 @@ This is the file format dedicated to saving SMSG Pro Golfers for championship pl
 
 **About:** This is a 16 byte segment which holds the (first and/or last) name of the golfer (i.e. The default name of "Gary Golf"). The current max length for names are 16 characters.
 
-## MISC
+## Customization
 - Location: `0x0020..0x002F`
 - Data type: `int[]`
 
 **About:** This is a 16 byte segment which holds unknown data that needs to be investigated. It is suspected that this contains golfer customization data (i.e. gender, age, attributes, etc...)
+
+### Character Traits `0x0021` 
+
+**Info:** This number represents the character traits in the left column under the name info on the in-game character customization page. The values are selected in a reverse binary format. See the table below for a visual representation of
+
+**Example:** If a golfer had a hex value of `0x13` at this location, that hex value would be equal to `10011` in binary. This would mean that the golfer had the traits of `Neat`, `Outgoing` and `Nice` (see table below).
+
+| `Value` | Neat | Outgoing | Active | Playful | Nice |
+| ------- | ---- | -------- | ------ | ------- | ---- |
+| `0x00`  |      |          |        |         |      |
+| `0x01`  | X    |          |        |         |      |
+| `0x02`  |      | X        |        |         |      |
+| `0x03`  | X    | X        |        |         |      |
+| `0x04`  |      |          | X      |         |      |
+| `0x05`  | X    |          | X      |         |      |
+| `0x06`  |      | X        | X      |         |      |
+| `0x07`  | X    | X        | X      |         |      |
+| `0x08`  |      |          |        | X       |      |
+| `0x09`  | X    |          |        | X       |      |
+| `0x0A`  |      | X        |        | X       |      |
+| `0x0B`  | X    | X        |        | X       |      |
+| `0x0C`  |      |          | X      | X       |      |
+| `0x0D`  | X    |          | X      | X       |      |
+| `0x0E`  |      | X        | X      | X       |      |
+| `0x0F`  | X    | X        | X      | X       |      |
+| `0x10`  |      |          |        |         | X    |
+| `0x11`  | X    |          |        |         | X    |
+| `0x12`  |      | X        |        |         | X    |
+| `0x13`  | X    | X        |        |         | X    |
+| `0x14`  |      |          | X      |         | X    |
+| `0x15`  | X    |          | X      |         | X    |
+| `0x16`  |      | X        | X      |         | X    |
+| `0x17`  | X    | X        | X      |         | X    |
+| `0x18`  |      |          |        | X       | X    |
+| `0x19`  | X    |          |        | X       | X    |
+| `0x1A`  |      | X        |        | X       | X    |
+| `0x1B`  | X    | X        |        | X       | X    |
+| `0x1C`  |      |          | X      | X       | X    |
+| `0x1D`  | X    |          | X      | X       | X    |
+| `0x1E`  |      | X        | X      | X       | X    |
+| `0x1F`  | X    | X        | X      | X       | X    |
+
+### Status/Age `0x0022` 
+Similar to above it appears the values are selected based off of the binary value of the number in this location. Note that the values from `0x07..0x17` are the main used values since they represent only one age (young/middle aged/mature) and one relationship status (single/married). For each value with any other combination (`0x00...0x06`, `0x18..0x1F`) only one (or none) of the status/age values will be filled in. For duplicates (e.g. `0x0A..0x0B` and `0x0C..0x0F`) the lower of the values (`0x0A` and `0x0C`) will be used.
+
+| `Value` | Young | Middle Aged | Mature | Single | Married | Divorced | Widowed | Gender |
+| ------- | ----- | ----------- | ------ | ------ | ------- | -------- | ------- | ------ |
+| `0x09`  | X     |             |        | X      |         |          |         | M      |
+| `0x0A`  |       | X           |        | X      |         |          |         | M      |
+| `0x0C`  |       |             | X      | X      |         |          |         | M      |
+| `0x11`  | X     |             |        |        | X       |          |         | M      |
+| `0x12`  |       | X           |        |        | X       |          |         | M      |
+| `0x14`  |       |             | X      |        | X       |          |         | M      |
+| `0x21`  | X     |             |        |        |         | X        |         | M      |
+| `0x22`  |       | X           |        |        |         | X        |         | M      |
+| `0x24`  |       |             | X      |        |         | X        |         | M      |
+| `0x41`  | X     |             |        |        |         |          | X       | M      |
+| `0x42`  |       | X           |        |        |         |          | X       | M      |
+| `0x44`  |       |             | X      |        |         |          | X       | M      |
+| `0x89`  | X     |             |        | X      |         |          |         | F      |
+| `0x8A`  |       | X           |        | X      |         |          |         | F      |
+| `0x8C`  |       |             | X      | X      |         |          |         | F      |
+| `0x91`  | X     |             |        |        | X       |          |         | F      |
+| `0x92`  |       | X           |        |        | X       |          |         | F      |
+| `0x94`  |       |             | X      |        | X       |          |         | F      |
+| `0xA1`  | X     |             |        |        |         | X        |         | F      |
+| `0xA2`  |       | X           |        |        |         | X        |         | F      |
+| `0xA4`  |       |             | X      |        |         | X        |         | F      |
+| `0xC1`  | X     |             |        |        |         |          | X       | F      |
+| `0xC2`  |       | X           |        |        |         |          | X       | F      |
+| `0xC4`  |       |             | X      |        |         |          | X       | F      |
+
+### Face Image `0x0023` 
+**About:** There are 24 possible faces for your golfer to use by default. The values range from `0x00..0x17` and are laid out as follows: 
+
+- `0x00..0x12` -> Standard faces.
+- `0x13` -> Custom face (upload your own `.pcx` image).
+- `0x14..0x17` -> Special faces (male golfers only).
+
+**NOTE:** Females only have the standard and custom face values (`0x00..0x13`). If you modify the golfer to have a face value grater than `0x13` the save may not load. 
+
+### Clothing `0x0024` 
+**Males:**
+| `Value` | Sleeve Length | Pants | Socks |
+| ------- | ------------- | ----- | ----- |
+| `0x00`  | Long          | Long  | Short |
+| `0x10`  | Long          | Long  | Long  |
+| `0x20`  | Long          | Long  | Long  | 
+| `0x30`  | Short         | Skirt | Short |
+
+**Females:**
+| `Value` | Sleeve Length | Pants | Socks |
+| ------- | ------------- | ----- | ----- |
+| `0x00`  | Long          | Long  | Short |
+| `0x10`  | Short         | Skirt | Short |
+| `0x20`  | Short         | Long  | Short | 
+| `0x30`  | None          | Skirt | Short |
+
+### `0x0025` 
+
+
 
 ## Description/Bio
 - Location `0x0020..0x022F`
