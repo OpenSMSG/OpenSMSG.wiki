@@ -177,7 +177,30 @@ It seems you need a value of `0x87` at position `0x002C` in order for color cust
 - Location `0x0230..0x071B`
 - Data type: `String[]`
 
-Phrases are 15 characters (bytes) in length and can fill up to 1250 bytes.  
+Phrases are 50 characters (bytes) in length and can fill up to 1250 bytes. 
+The 20 phrase slots in the game's character edit screen are: 
+<ol>
+  <li>Signature saying...</li>
+  <li style="color:green">Made a good shot...</li>
+  <li style="color:green">Too easy shot...</li>
+  <li>Hard shot...</li>
+  <li>Really hard shot...</li>
+  <li style="color:red">Hit bad shot...</li>
+  <li style="color:red">Hit worse shot...</li>
+  <li style="color:red">Almost hit by ball...</li>
+  <li style="color:red">Hit a tree...</li>
+  <li style="color:red">Hit into the water...</li>
+  <li style="color:green">Notices scenic improvement...</li>
+  <li style="color:red">Notices ugly item...</li>
+  <li style="color:green">Notices animal...</li>
+  <li style="color:red">Long wait at the tee...</li>
+  <li style="color:red">Getting thirsty...</li>
+  <li style="color:green">Found a drink...</li>
+  <li style="color:red">Getting hungry...</li>
+  <li style="color:green">Found some food...</li>
+  <li>Getting tired..</li>
+  <li style="color:green">Found a bench...</li>
+</ol>
 
 ## Stats/Abilities
 
