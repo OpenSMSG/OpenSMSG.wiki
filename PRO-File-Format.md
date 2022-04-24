@@ -25,7 +25,7 @@ This is the file format dedicated to saving SMSG Pro Golfers for championship pl
 **Example:** If a golfer had a hex value of `0x13` at this location, that hex value would be equal to `10011` in binary. This would mean that the golfer had the traits of `Neat`, `Outgoing` and `Nice` (see table below).
 
 | `Value` | Neat | Outgoing | Active | Playful | Nice |
-| ------- |:----:|:--------:|:------:|:-------:|:----:|
+|:-------:|:----:|:--------:|:------:|:-------:|:----:|
 | `0x00`  |      |          |        |         |      |
 | `0x01`  | X    |          |        |         |      |
 | `0x02`  |      | X        |        |         |      |
@@ -63,7 +63,7 @@ This is the file format dedicated to saving SMSG Pro Golfers for championship pl
 Similar to above it appears the values are selected based off of the binary value of the number in this location. Note that the values from `0x07..0x17` are the main used values since they represent only one age (young/middle aged/mature) and one relationship status (single/married). For each value with any other combination (`0x00...0x06`, `0x18..0x1F`) only one (or none) of the status/age values will be filled in. For duplicates (e.g. `0x0A..0x0B` and `0x0C..0x0F`) the lower of the values (`0x0A` and `0x0C`) will be used.
 
 | `Value` | Young | Middle Aged | Mature | Single | Married | Divorced | Widowed | Gender |
-| ------- |:-----:|:-----------:|:------:|:------:|:-------:|:--------:|:-------:|:------:|
+|:-------:|:-----:|:-----------:|:------:|:------:|:-------:|:--------:|:-------:|:------:|
 | `0x09`  | X     |             |        | X      |         |          |         | M      |
 | `0x0A`  |       | X           |        | X      |         |          |         | M      |
 | `0x0C`  |       |             | X      | X      |         |          |         | M      |
@@ -92,11 +92,37 @@ Similar to above it appears the values are selected based off of the binary valu
 ### Face Image `0x0023` 
 **About:** There are 24 possible faces for your golfer to use by default. The values range from `0x00..0x17` and are laid out as follows: 
 
-- `0x00..0x12` -> Standard faces.
-- `0x13` -> Custom face (upload your own `.pcx` image).
-- `0x14..0x17` -> Special faces (male golfers only).
+| `Value` | Category | Gender| Notes |
+|:-------:| -------- |:-----:| ----- |
+| `0x00`  | Standard | M/F   |       |
+| `0x01`  | Standard | M/F   |       |
+| `0x02`  | Standard | M/F   |       |
+| `0x03`  | Standard | M/F   |       |
+| `0x04`  | Standard | M/F   |       |
+| `0x05`  | Standard | M/F   |       |
+| `0x06`  | Standard | M/F   |       |
+| `0x07`  | Standard | M/F   |       |
+| `0x08`  | Standard | M/F   | This is Gary Golf's default head. |
+| `0x09`  | Standard | M/F   |       |
+| `0x0A`  | Standard | M/F   |       |
+| `0x0B`  | Standard | M/F   |       |
+| `0x0C`  | Standard | M/F   |       |
+| `0x0D`  | Standard | M/F   |       |
+| `0x0E`  | Standard | M/F   |       |
+| `0x0F`  | Standard | M/F   |       |
+| `0x10`  | Standard | M/F   |       |
+| `0x11`  | Standard | M/F   |       |
+| `0x12`  | Standard | M/F   |       |
+| `0x13`  | Custom   | M/F   | Upload a custom `.pcx` image for this to work. |
+| `0x14`  | Special  | M     |       |
+| `0x15`  | Special  | M     |       |
+| `0x16`  | Special  | M     | Monkey with glasses. |
+| `0x17`  | Special  | M     |       |
 
-**NOTE:** Females only have the standard and custom face values (`0x00..0x13`). If you modify the golfer to have a face value grater than `0x13` the save may not load. 
+**NOTE:** 
+- Females only have the standard and custom face values (`0x00..0x13`). 
+- If you modify the golfer to have a face value grater than `0x13` the save may not load. 
+- Different Skin colored faces can also change the golfer's skin color regardless of the value set in the file.
 
 ### Body Type (Clothing) `0x0024` 
 **Males:**
