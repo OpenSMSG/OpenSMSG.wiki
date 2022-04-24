@@ -25,7 +25,7 @@ This is the file format dedicated to saving SMSG Pro Golfers for championship pl
 **Example:** If a golfer had a hex value of `0x13` at this location, that hex value would be equal to `10011` in binary. This would mean that the golfer had the traits of `Neat`, `Outgoing` and `Nice` (see table below).
 
 | `Value` | Neat | Outgoing | Active | Playful | Nice |
-| ------- | ---- | -------- | ------ | ------- | ---- |
+| ------- |:----:|:--------:|:------:|:-------:|:----:|
 | `0x00`  |      |          |        |         |      |
 | `0x01`  | X    |          |        |         |      |
 | `0x02`  |      | X        |        |         |      |
@@ -63,7 +63,7 @@ This is the file format dedicated to saving SMSG Pro Golfers for championship pl
 Similar to above it appears the values are selected based off of the binary value of the number in this location. Note that the values from `0x07..0x17` are the main used values since they represent only one age (young/middle aged/mature) and one relationship status (single/married). For each value with any other combination (`0x00...0x06`, `0x18..0x1F`) only one (or none) of the status/age values will be filled in. For duplicates (e.g. `0x0A..0x0B` and `0x0C..0x0F`) the lower of the values (`0x0A` and `0x0C`) will be used.
 
 | `Value` | Young | Middle Aged | Mature | Single | Married | Divorced | Widowed | Gender |
-| ------- | ----- | ----------- | ------ | ------ | ------- | -------- | ------- | ------ |
+| ------- |:-----:|:-----------:|:------:|:------:|:-------:|:--------:|:-------:|:------:|
 | `0x09`  | X     |             |        | X      |         |          |         | M      |
 | `0x0A`  |       | X           |        | X      |         |          |         | M      |
 | `0x0C`  |       |             | X      | X      |         |          |         | M      |
@@ -104,7 +104,7 @@ Similar to above it appears the values are selected based off of the binary valu
 | ------- | ------------- | ----- | ----- |
 | `0x00`  | Long          | Long  | Short |
 | `0x10`  | Short         | Long  | Long  |
-| `0x20`  | Long          | Long  | Long  | 
+| `0x20`  | Short         | Long  | Short | 
 | `0x30`  | Short (Polo)  | Short | Short |
 
 **Females:**
@@ -117,18 +117,20 @@ Similar to above it appears the values are selected based off of the binary valu
 
 ### Clothing Color `0x0025..0x0028` 
 
-| `Value` | Shirt Color `0x0025` | Pants Color `0x0026` | Glove Color `0x0027` | Skin Color `0x0028` |
-| ------- | ----------- | ----------- | ----------- | ----------- |
-| `0x00`  | White       | Black       | Pink        | Pink        |
-| `0x01`  | Yellow      | Blue        | Beige       | Beige       |
-| `0x02`  | Orange      | Teal        | Brown       | Brown       |
-| `0x03`  | Red         | Green       | Black       | Black       |
-| `0x04`  | Dark Red    | Light Green | White       |             |
-| `0x05`  | Green       | Orange      |             |             |
-| `0x06`  | Teal        | Red         |             |             |
-| `0x07`  | Blue        | Tan         |             |             |
-| `0x08`  | Purple      | Yellow      |             |             |
-| `0x09`  | Black       | White       |             |             |
+It seems you need a value of `0x87` at position `0x002C` in order for color customizations to work properly. If this is not present the character defaults to the traditional white top and black bottoms
+
+| `Value` | Top Color `0x0025` | Bottom Color `0x0026` | Glove Color `0x0027` | Skin Color `0x0028` |
+| ------- | ------------------ | --------------------- | -------------------- | ------------------- |
+| `0x00`  | White              | Black                 | Pink                 | Pink                |
+| `0x01`  | Yellow             | Blue                  | Beige                | Beige               |
+| `0x02`  | Orange             | Teal                  | Brown                | Brown               |
+| `0x03`  | Red                | Green                 | Black                | Black               |
+| `0x04`  | Dark Red           | Light Green           | White                |                     |
+| `0x05`  | Green              | Orange                |                      |                     |
+| `0x06`  | Teal               | Red                   |                      |                     |
+| `0x07`  | Blue               | Tan                   |                      |                     |
+| `0x08`  | Purple             | Yellow                |                      |                     |
+| `0x09`  | Black              | White                 |                      |                     |
 
 ### Body Type `0x002C`
 | `Value` | Body Type   |
