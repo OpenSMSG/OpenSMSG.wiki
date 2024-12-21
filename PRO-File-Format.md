@@ -14,11 +14,11 @@ This is the file format dedicated to saving SMSG Pro Golfers for championship pl
 
 ## Customization
 - Location: `0x0020..0x002F`
-- Data type: `int[]`
+- Data type: `u8[]`
 
 **About:** This is a 16 byte segment which is suspected to contain golfer customization data (i.e. gender, age, attributes, etc...)
 
-### Character Traits `0x0021` 
+### Character Traits `0x0020` 
 
 **Info:** This number represents the character traits in the left column under the name info on the in-game character customization page. The values are selected in a reverse binary format. See the table below for a visual representation of
 
@@ -59,7 +59,7 @@ This is the file format dedicated to saving SMSG Pro Golfers for championship pl
 | `0x1E`  |      | X        | X      | X       | X    |
 | `0x1F`  | X    | X        | X      | X       | X    |
 
-### Status/Age `0x0022` 
+### Status/Age `0x0021` 
 Similar to above it appears the values are selected based off of the binary value of the number in this location. Note that the values from `0x07..0x17` are the main used values since they represent only one age (young/middle aged/mature) and one relationship status (single/married). For each value with any other combination (`0x00...0x06`, `0x18..0x1F`) only one (or none) of the status/age values will be filled in. For duplicates (e.g. `0x0A..0x0B` and `0x0C..0x0F`) the lower of the values (`0x0A` and `0x0C`) will be used.
 
 | `Value` | Young | Middle Aged | Mature | Single | Married | Divorced | Widowed | Gender |
@@ -89,7 +89,7 @@ Similar to above it appears the values are selected based off of the binary valu
 | `0xC2`  |       | X           |        |        |         |          | X       | F      |
 | `0xC4`  |       |             | X      |        |         |          | X       | F      |
 
-### Face Image `0x0023` 
+### Face Image `0x0022` 
 **About:** There are 24 possible faces for your golfer to use by default. The values range from `0x00..0x17` and are laid out as follows: 
 
 | `Value` | Category | Gender| Notes |
@@ -124,7 +124,7 @@ Similar to above it appears the values are selected based off of the binary valu
 - If you modify the golfer to have a face value grater than `0x13` the save may not load. 
 - Different Skin colored faces can also change the golfer's skin color regardless of the value set in the file.
 
-### Body Type (Clothing) `0x0024` 
+### Body Type (Clothing) `0x0023` 
 **Males:**
 | `Value` | Sleeve Length | Pants | Socks |
 | ------- | ------------- | ----- | ----- |
@@ -141,24 +141,24 @@ Similar to above it appears the values are selected based off of the binary valu
 | `0x20`  | Short         | Long  | Short | 
 | `0x30`  | None          | Skirt | Short |
 
-### Clothing Color `0x0025..0x0028` 
+### Clothing Color `0x0024..0x0027` 
 
-It seems you need a value of `0x87` at position `0x002C` in order for color customizations to work properly. If this is not present the character defaults to the traditional white top and black bottoms
+NIt seems you need a value of `0x87` at position `0x002C` in order for color customizations to work properly. If this is not present the character defaults to a white top and black bottoms
 
-| `Value` | Top Color `0x0025` | Bottom Color `0x0026` | Glove Color `0x0027` | Skin Color `0x0028` |
-| ------- | ------------------ | --------------------- | -------------------- | ------------------- |
-| `0x00`  | White              | Black                 | Pink                 | Pink                |
-| `0x01`  | Yellow             | Blue                  | Beige                | Beige               |
-| `0x02`  | Orange             | Teal                  | Brown                | Brown               |
-| `0x03`  | Red                | Green                 | Black                | Black               |
-| `0x04`  | Dark Red           | Light Green           | White                |                     |
-| `0x05`  | Green              | Orange                |                      |                     |
-| `0x06`  | Teal               | Red                   |                      |                     |
-| `0x07`  | Blue               | Tan                   |                      |                     |
-| `0x08`  | Purple             | Yellow                |                      |                     |
-| `0x09`  | Black              | White                 |                      |                     |
+| `Value` | Top Color @`0x0025` | Bottom Color @`0x0026` | Glove Color @`0x0027` | Skin Color @`0x0028` |
+| ------- | ------------------- | ---------------------- | --------------------- | -------------------- |
+| `0x00`  | White               | Black                  | Pink                  | Pink                 |
+| `0x01`  | Yellow              | Blue                   | Beige                 | Beige                |
+| `0x02`  | Orange              | Teal                   | Brown                 | Brown                |
+| `0x03`  | Red                 | Green                  | Black                 | Black                |
+| `0x04`  | Dark Red            | Light Green            | White                 |                      |
+| `0x05`  | Green               | Orange                 |                       |                      |
+| `0x06`  | Teal                | Red                    |                       |                      |
+| `0x07`  | Blue                | Tan                    |                       |                      |
+| `0x08`  | Purple              | Yellow                 |                       |                      |
+| `0x09`  | Black               | White                  |                       |                      |
 
-### Body Type `0x002C`
+### Body Type @`0x002C`
 | `Value` | Body Type   |
 | ------- | ----------- |
 | `0x87`  | Color Flag? |
