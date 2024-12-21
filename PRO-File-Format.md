@@ -2,7 +2,7 @@ This is the file format dedicated to saving SMSG Pro Golfers for championship pl
 
 ## Title
 - Location: `0x0000..0x000F`
-- Data Type: `Integer` 
+- Data Type: `String` 
 
 **About:** This is a 16 byte segment which holds the title of the golfer (i.e. The "Golf Pro" text which precedes Gary Golf's name). The current max length for titles are 16 characters.
 
@@ -16,7 +16,7 @@ This is the file format dedicated to saving SMSG Pro Golfers for championship pl
 - Location: `0x0020..0x002F`
 - Data type: `int[]`
 
-**About:** This is a 16 byte segment which holds unknown data that needs to be investigated. It is suspected that this contains golfer customization data (i.e. gender, age, attributes, etc...)
+**About:** This is a 16 byte segment which is suspected to contain golfer customization data (i.e. gender, age, attributes, etc...)
 
 ### Character Traits `0x0021` 
 
